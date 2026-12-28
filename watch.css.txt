@@ -1,0 +1,76 @@
+.comparison-section{
+    padding:60px 20px;
+    text-align:center;
+    background-color:#f9f9f9;
+}
+
+.comparison-section h2{
+    font-size:2.5rem;
+    margin-bottom:40px;
+}
+
+.comparison-grid{
+    display:flex;
+    justify-content:center;
+    align-items:stretch; 
+    color:black;
+    padding:10px 20px;
+    position:relative;
+    z-index:10;
+    gap:20px;
+}
+
+.comparison-card{
+    background-color: rgb(253, 252, 252);
+    padding: 30px;
+    border-radius:20px;
+    box-shadow:0 8px 40px rgb(0, 0, 0, 0.4);
+    text-align:center;
+    margin-bottom:70px;
+    max-width:80%;
+    gap:40px;
+    transition: transform 0.3s ease;
+}
+
+.comparison-card:hover{
+    transform: scale(1.03);
+}
+
+.comparison-card ul{
+    list-style-type:none;
+    padding: 10px;
+    margin-bottom: 30px;
+    color:black;
+    font-size:20px;
+    font-weight:400;
+}
+
+.comparison-card ul li{
+    margin-bottom:10px;
+}
+
+.comparison-card ul li i{
+    margin-right: 10px;
+    color:#0071e3;
+    font-size:1.2rem;
+}
+
+h4{
+    font-size: 20px;
+    margin-bottom:15px;
+    color:#0071e3;
+}
+
+.iphone{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin:20px 0;
+}
+
+.iphone img{
+    object-fit: contain;
+    width:200px;
+    height:auto;
+}
+

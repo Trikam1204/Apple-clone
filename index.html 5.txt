@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet"> 
+    <title>Apple Clone</title>
+</head>
+
+
+<body>
+
+<header class="top-nav">
+    <div class="logo">
+        <a href="index.html"><i class="fab fa-apple"></i></a>
+    </div>
+    <nav class="nav-menu">
+        <ul>
+            <li><a href="mac.html">Mac</a></li>
+            <li><a href="ipad.html">iPad</a></li>
+            <li><a href="iphone.html">iPhone</a></li>
+            <li><a href="watch.html">Watch</a></li>
+            <li><a href="#airpods-section">Airpods</a></li>
+            <li><a href="#tv-section">TV and Home</a></li>
+            <li><a href="#entertainment-section">Entertainment</a></li>
+            <li><a href="#">Accessories</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li class="search"><a href="#"><i class="fas fa-search"></i></a></li>
+            <li class="cart"><a href="#"><i class="fas fa-shopping-cart"></i></a></li>
+        </ul>
+    </nav>
+</header>
+
+<!--iphone hero section(video)-->
+<section class="hero-section" id="iphone-hero">
+    <video autoplay muted loop class="hero-video">
+        <source src="iphone.mp4">
+    </video>
+    <div class="hero-text-card">
+        <h1>iPhone 15</h1>
+        <p>Wonderfully Capable.</p>
+        <ul>
+            <li>6.1 inch Super Retina XDR Display.</li>
+            <li>New A17 Bionic Chip for incredible performance.</li>
+            <li>Advance dual-camera system with Night mode.</li>  
+        </ul>
+        <div class="hero-buttons">
+            <a href="#" class="hero-btn">Learn More</a>
+            <a href="#" class="hero-btn">Buy</a>
+        </div>
+    </div>
+</section>
+
+<!--iphone product section-->
+<section class="product-section" id="iphone-section">
+    <h2>iPhones</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="iphone 15.png">
+            <h3>iPhone 15</h3>
+            <p>Wonderfully Capable.</p>
+            <div class="product-price">Starting at $630</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="iphone 14.png">
+            <h3>iPhone 14</h3>
+            <p>Still the best choice.</p>
+            <div class="product-price">Starting at $330</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="iphone se.png">
+            <h3>iPhone SE</h3>
+            <p>The most affordable option</p>
+            <div class="product-price">Starting at $430</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+    </div>
+
+    <div class="comparison-section">
+        <h3>Compare iPhone Models</h3>
+        <div class="comparison-grid">
+
+            <div class="comparison-card">
+                <img src="iphone 15.png">
+                <h4>iPhone 15</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>A17 Bionic Chip</li>
+                    <li><i class="fas fa-check"></i>6.1-inch Display</li>
+                    <li><i class="fas fa-check"></i>Dual Camera System</li>
+                    <li><i class="fas fa-check"></i>48MP Main Camera</li>
+                    <li><i class="fas fa-check"></i>4K Video</li>
+                </ul>
+                <div class="comparison-price">Starting at $630</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="iphone 14.png">
+                <h4>iPhone 14</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>A16 Bionic Chip</li>
+                    <li><i class="fas fa-check"></i>6.1-inch Display</li>
+                    <li><i class="fas fa-check"></i>Dual Camera System</li>
+                    <li><i class="fas fa-check"></i>12MP Main Camera</li>
+                    <li><i class="fas fa-check"></i>4K Video</li>
+                </ul>
+                <div class="comparison-price">Starting at $330</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="iphone se.png">
+                <h4>iPhone SE</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>A15 Bionic Chip</li>
+                    <li><i class="fas fa-times"></i>4.7-inch Display</li>
+                    <li><i class="fas fa-times"></i>Single Camera System</li>
+                    <li><i class="fas fa-check"></i>12MP Main Camera</li>
+                    <li><i class="fas fa-times"></i>4K Video</li>
+                </ul>
+                <div class="comparison-price">Starting at $430</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!--ipad product section-->
+<section class="hero-section" id="ipad-hero">
+    <video autoplay muted loop class="hero-video">
+        <source src="pad.mp4">
+    </video>
+    <div class="hero-text-card">
+        <h1>iPad Pro</h1>
+        <p>Supercharged by M2.</p>
+        <ul>
+            <li>12.9 inch Liquid Retina XDR Display</li>
+            <li>Powerful M2 Chip</li>
+            <li>Support for Apple Pencil (Second Generation)</li>  
+        </ul>
+        <div class="hero-buttons">
+            <a href="#" class="hero-btn">Learn More</a>
+            <a href="#" class="hero-btn">Buy</a>
+        </div>
+    </div>
+</section>
+
+<section class="product-section" id="ipad-section">
+    <h2>iPad</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="ipad pro.png">
+            <h3>iPad Pro</h3>
+            <p>Supercharged by M2</p>
+            <div class="product-price">Starting at $999</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="ipad air.png">
+            <h3>iPad Air</h3>
+            <p>Light. Bright. Full of Might</p>
+            <div class="product-price">Starting at $599</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="ipad.png">
+            <h3>iPad</h3>
+            <p>Delightfully Capable</p>
+            <div class="product-price">Starting at $349</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+    </div>
+
+    <div class="comparison-section">
+        <h3>Compare iPad Models</h3>
+        <div class="comparison-grid">
+
+            <div class="comparison-card">
+                <img src="ipad pro.png">
+                <h4>iPad Pro</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>M2 Chip</li>
+                    <li><i class="fas fa-check"></i>12.9-inch Display</li>
+                    <li><i class="fas fa-check"></i>Dual Camera System</li>
+                    <li><i class="fas fa-check"></i>48MP Main Camera</li>
+                    <li><i class="fas fa-check"></i>4K Video</li>
+                </ul>
+                <div class="comparison-price">Starting at $999</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="ipad air.png">
+                <h4>iPad Air</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>M1Chip</li>
+                    <li><i class="fas fa-check"></i>10.9-inch Display</li>
+                    <li><i class="fas fa-check"></i>Single Camera System</li>
+                    <li><i class="fas fa-check"></i>12MP Main Camera</li>
+                    <li><i class="fas fa-check"></i>4K Video</li>
+                </ul>
+                <div class="comparison-price">Starting at $599</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="ipad.png">
+                <h4>iPad</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>A14 Bionic Chip</li>
+                    <li><i class="fas fa-times"></i>10.2-inch Display</li>
+                    <li><i class="fas fa-times"></i>Single Camera System</li>
+                    <li><i class="fas fa-check"></i>12MP Main Camera</li>
+                    <li><i class="fas fa-times"></i>4K Video</li>
+                </ul>
+                <div class="comparison-price">Starting at $349</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!--mac section(video)-->
+<section class="hero-section" id="mac-hero">
+    <video autoplay muted loop class="hero-video">
+        <source src="mac.mp4">
+    </video>
+    <div class="hero-text-card">
+        <h1>MacBook Pro</h1>
+        <p>Supercharged By M2 Pro</p>
+        <ul>
+            <li>14.2 inch Liquid Retina XDR Display</li>
+            <li>Up to 64GB of Unified Memory</li>
+            <li>Advanced Thermal Systems For Better Performace</li>  
+            <li>Six-Speaker Sound System With Studio-Quality Microphones</li>  
+        </ul>
+        <div class="hero-buttons">
+            <a href="#" class="hero-btn">Learn More</a>
+            <a href="#" class="hero-btn">Buy</a>
+        </div>
+    </div>
+</section>
+
+<section class="product-section" id="mac-section">
+    <h2>Macs</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="macbook air.png">
+            <h3>MacBook Air</h3>
+            <p>Supercharged by M2</p>
+            <div class="product-price">Starting at $1099</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="macbook pro.png">
+            <h3>MavBook Pro</h3>
+            <p>The Power to Create Anything You Can Imagine</p>
+            <div class="product-price">Starting at $1699</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="i mac.png">
+            <h3>iMac</h3>
+            <p>The all in one for all kinds of work and play</p>
+            <div class="product-price">Starting at $1299</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+    </div>
+
+    <div class="comparison-section">
+        <h3>Compare Mac Models</h3>
+        <div class="comparison-grid">
+
+            <div class="comparison-card">
+                <img src="macbook air.png">
+                <h4>MacBook Air</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>M2 Chip</li>
+                    <li><i class="fas fa-check"></i>13.6-inch Display</li>
+                    <li><i class="fas fa-times"></i>No Touch Bar</li>
+                    <li><i class="fas fa-check"></i>1080 FaceTime HD Camera</li>
+                    <li><i class="fas fa-check"></i>18 Hour Battery Life</li>
+                </ul>
+                <div class="comparison-price">Starting at $1099</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="macbook pro.png">
+                <h4>MacBook Pro</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>M2 Chip</li>
+                    <li><i class="fas fa-check"></i>14.2-inch Display</li>
+                    <li><i class="fas fa-check"></i>Touch Bar</li>
+                    <li><i class="fas fa-check"></i>1080 FaceTime HD Camera</li>
+                    <li><i class="fas fa-check"></i>20 Hour Battery Life</li>
+                </ul>
+                <div class="comparison-price">Starting at $1699</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="i mac.png">
+                <h4>iMac</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>M1 Chip</li>
+                    <li><i class="fas fa-check"></i>24-inch 4.5K Retina Display</li>
+                    <li><i class="fas fa-times"></i>No Touch Bar</li>
+                    <li><i class="fas fa-check"></i>1000P FaceTime HD Camera</li>
+                    <li><i class="fas fa-times"></i>Up to 18 Hours of Battery Life</li>
+                </ul>
+                <div class="comparison-price">Starting at $1299</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<!--watch hero section(video)-->
+<section class="hero-section" id="watch-hero">
+    <video autoplay muted loop class="hero-video">
+        <source src="watch.mp4">
+    </video>
+    <div class="hero-text-card">
+        <h1>Apple Watch Ultra</h1>
+        <p>Adventure Awaits</p>
+        <ul>
+            <li>49mm Titanium Case</li>
+            <li>Dual-Frequency GPS</li>
+            <li>WR100 Water Resistance</li>  
+            <li>Up to 36 Hours of Battery Life</li>  
+        </ul>
+        <div class="hero-buttons">
+            <a href="#" class="hero-btn">Learn More</a>
+            <a href="#" class="hero-btn">Buy</a>
+        </div>
+    </div>
+</section>
+
+<section class="product-section" id="iwatch-section">
+    <h2>Apple Watches</h2>
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="watch ultra.png">
+            <h3>Apple Watch Ultra</h3>
+            <p>Adventure Awaits</p>
+            <div class="product-price">Starting at $630</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="watch.png">
+            <h3>Apple Watch Series 8</h3>
+            <p>A Healthy Leap Ahead.</p>
+            <div class="product-price">Starting at $330</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+        <div class="product-card">
+            <img src="watch se.png">
+            <h3>Apple Watch SE</h3>
+            <p>More Capability. More Value</p>
+            <div class="product-price">Starting at $430</div>
+            <a href="#" class="product-btn">Learn More</a>
+            <a href="#" class="product-btn">Buy</a>
+        </div>
+    </div>
+
+    <div class="comparison-section">
+        <h3>Compare Apple Watch Models</h3>
+        <div class="comparison-grid">
+
+            <div class="comparison-card">
+                <img src="watch ultra.png">
+                <h4>Apple Watch ultra</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>Rugged Titanium Case</li>
+                    <li><i class="fas fa-check"></i>49mm Display</li>
+                    <li><i class="fas fa-check"></i>Dual Frequency GPS</li>
+                    <li><i class="fas fa-check"></i>Up to 36 Hours of Battery Life</li>
+                    <li><i class="fas fa-check"></i>WR100 Water Resistance</li>
+                </ul>
+                <div class="comparison-price">Starting at $630</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="watch.png">
+                <h4>iPhone 14</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>Aluminum and Stainless Steel Case</li>
+                    <li><i class="fas fa-check"></i>41mm or 45mm Display</li>
+                    <li><i class="fas fa-check"></i>Advanced Health Sesors</li>
+                    <li><i class="fas fa-check"></i>Up to 18 Hours of Battery Life</li>
+                    <li><i class="fas fa-check"></i>WR50 Water Resistance</li>
+                </ul>
+                <div class="comparison-price">Starting at $330</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+
+            <div class="comparison-card">
+                <img src="watch se.png">
+                <h4>iPhone SE</h4>
+                <ul>
+                    <li><i class="fas fa-check"></i>Aluminum Case</li>
+                    <li><i class="fas fa-check"></i>40mm or 44mm Display</li>
+                    <li><i class="fas fa-check"></i>Essential Health and Safety Feautures</li>
+                    <li><i class="fas fa-check"></i>Up to 18 Hours of Battery Life</li>
+                    <li><i class="fas fa-check"></i>WR50 Water Resistance</li>
+                </ul>
+                <div class="comparison-price">Starting at $430</div>
+                <a href="#" class="product-btn">Buy</a>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+<section class="why-choose-apple">
+    <h2>Why Choose Apple?</h2>
+    <div class="why-choose-content">
+    <div class="why-choose-item">
+        <i class="fas fa-shield-alt"></i>
+        <h3>Privacy and Security</h3>
+        <p>Apple devices are designed to protect you personal information and data.</p>
+    </div>
+
+    <div class="why-choose-item">
+        <i class="fas fa-leaf"></i>
+        <h3>Environmental Responsibility</h3>
+        <p>Apple is commited to reducing environmental impact through sustainable practices.</p>
+    </div>
+
+    <div class="why-choose-item">
+        <i class="fas fa-heart"></i>
+        <h3>Our Customer Support</h3>
+        <p>Apple's customer support is known for its excellence, providing help whenever you need it.</p>
+    </div>
+    </div>
+</section>
+
+<footer class="bottom-footer">
+    <div class="footer-links">
+        <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Sales Policy</a></li>
+            <li><a href="#">Legal</a></li>
+        </ul>
+    </div>
+
+    <div class="social-links">
+            <a href="#"><i class="fab fa-facebook"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+    </div>
+    <p>&copy; 2026 Apple Inc. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
